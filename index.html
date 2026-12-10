@@ -1,0 +1,81 @@
+---
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2100年の万博を舞台に、遊んだ子が次の体験をつくるVRテーマパーク。">
+  <meta name="theme-color" content="#f5f3ee">
+  <title>DREAM EXPO｜子供が主役の、一生完成しないテーマパーク</title>
+  <link rel="icon" href="media/dream-expo-logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <header class="site-header">
+    <a href="./" aria-label="DREAM EXPO ホーム"><img class="logo" src="media/dream-expo-logo.png" alt="DREAM EXPO" width="148" height="58"></a>
+    <nav aria-label="サイト内メニュー">
+      <a href="#worlds">4つのエリア</a>
+      <a href="#create">つくって遊ぶ</a>
+      <a class="nav-trailer" href="#trailer">映像を見る <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <img class="hero-photo" src="media/park.jpg" alt="湖を囲むDREAM EXPOのパビリオン" fetchpriority="high">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span>2100年の万博 × VR</p>
+        <h1 id="page-title">{{ site.data.content.headline | escape | newline_to_br }}</h1>
+        <p class="hero-caption">{{ site.data.content.tagline | escape }}</p>
+        <a class="button button-light" href="#trailer"><span class="play" aria-hidden="true">▶</span> 体験映像を見る <span class="runtime">37秒</span></a>
+      </div>
+      <span class="image-source">開発中の会場画面</span>
+    </section>
+    <section id="worlds" class="section worlds" aria-labelledby="worlds-title">
+      <div class="section-heading">
+        <h2 id="worlds-title">4つの世界へ。</h2>
+        <p>森から宇宙まで。<br>どの世界から遊びに行こう？</p>
+      </div>
+      <div class="world-grid">
+        <article class="world hope">
+          <img src="media/hope.jpg" alt="HOPEでパビリオンの壁を組み立てる開発画面" loading="lazy">
+          <div><h3>HOPE</h3><p>{{ site.data.content.hope | escape }}</p></div>
+        </article>
+        <article class="world green">
+          <img src="media/green.jpg" alt="Green Worldの森で生き物に手を差し出す開発画面" loading="lazy">
+          <div><h3>Green World</h3><p>{{ site.data.content.green | escape }}</p></div>
+        </article>
+        <article class="world dramatic">
+          <img src="media/dramatic.jpg" alt="Dramaticの劇場を舞う折り鶴の開発画面" loading="lazy">
+          <div><h3>Dramatic</h3><p>{{ site.data.content.dramatic | escape }}</p></div>
+        </article>
+        <article class="world future">
+          <img src="media/future.jpg" alt="FUTUREのシアターを満たす青い光の開発画面" loading="lazy">
+          <div><h3>FUTURE</h3><p>{{ site.data.content.future | escape }}</p></div>
+        </article>
+      </div>
+    </section>
+    <section id="create" class="create" aria-labelledby="create-title">
+      <div class="create-copy">
+        <h2 id="create-title">遊んだ君が、<br>次の体験をつくる。</h2>
+        <p>{{ site.data.content.create | escape }}</p>
+      </div>
+      <figure><img src="media/poster.jpg" alt="VRゴーグルで遊ぶ子と、友だちが作った光の道を歩く子を描いたDREAM EXPOのポスター" loading="lazy"><figcaption>広報イメージ</figcaption></figure>
+    </section>
+    <section id="trailer" class="section trailer" aria-labelledby="trailer-title">
+      <div class="section-heading"><h2 id="trailer-title">映像で、万博へ。</h2></div>
+      <video controls playsinline preload="none" poster="media/park.jpg" width="1280" height="720" aria-label="DREAM EXPOの体験紹介映像">
+        <source src="media/trailer.mp4" type="video/mp4">
+        <a href="media/trailer.mp4">体験映像を開く</a>
+      </video>
+      <p>Questのプレイ映像と開発中の会場映像をもとにした紹介動画です。</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <img class="logo" src="media/dream-expo-logo.png" alt="DREAM EXPO" width="148" height="58" loading="lazy">
+    <p>子供が主役の、一生完成しないテーマパーク。</p>
+    <a href="#main">ページ上部へ ↑</a>
+  </footer>
+</body>
+</html>
