@@ -1,11 +1,7 @@
-# DREAM EXPO 広報サイト
+# DREAM EXPO 広報サイトの旧URL
 
-## 文章の更新
+旧 `/dream-expo/` の入口は、新しい `/dreamexpo/` へ転送します。公開済みの画像・動画への旧リンクは、引き続き利用できます。
 
-GitHubの [_data/content.yml](_data/content.yml) を開き、右上の鉛筆アイコンを押します。冒頭の見出し、4エリア・制作広場の紹介文、事業の仕組み、協力募集の内容と問い合わせ先を編集できます。文章を変えて `Commit changes` を押すと、GitHub Pagesが公開ページを更新します。
-
-- `index.html` はページの並びと画像・動画の指定です。
-- `style.css` は色、文字、スマートフォン表示を調整するファイルです。
-- `media/` はサイトに掲載する写真・ロゴ・動画です。
-
-公開元は `main` ブランチのトップフォルダです。
+- [新しい公開サイト](https://kuto888885.github.io/dreamexpo/)
+- [現在の編集用リポジトリ](https://github.com/kuto888885/dreamexpo)
+- [紹介文や協力募集を編集](https://github.com/kuto888885/dreamexpo/edit/main/_data/content.yml)

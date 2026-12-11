@@ -1,122 +1,22 @@
----
----
 <!doctype html>
 <html lang="ja">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="2100年の万博を舞台に、遊んだ子が次の体験をつくるVRテーマパーク。">
-  <meta name="theme-color" content="#f5f3ee">
-  <title>DREAM EXPO｜子供が主役の、一生完成しないテーマパーク</title>
-  <link rel="icon" href="media/dream-expo-logo.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
+  <title>DREAM EXPOのサイトは移転しました</title>
+  <link rel="canonical" href="https://kuto888885.github.io/dreamexpo/">
+  <script>
+    const destination = new URL("https://kuto888885.github.io/dreamexpo/");
+    destination.search = window.location.search;
+    destination.hash = window.location.hash;
+    window.location.replace(destination.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="2; url=https://kuto888885.github.io/dreamexpo/"></noscript>
 </head>
 <body>
-  <a class="skip" href="#main">本文へ</a>
-  <header class="site-header">
-    <a href="./" aria-label="DREAM EXPO ホーム"><img class="logo" src="media/dream-expo-logo.png" alt="DREAM EXPO" width="148" height="58"></a>
-    <nav aria-label="サイト内メニュー">
-      <a href="#worlds">4つのエリア</a>
-      <a href="#create">つくって遊ぶ</a>
-      <a class="nav-trailer" href="#trailer">映像を見る <span aria-hidden="true">↘</span></a>
-      <a class="nav-partners" href="#model">事業・協力募集</a>
-    </nav>
-  </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="page-title">
-      <img class="hero-photo" src="media/park.jpg" alt="湖を囲むDREAM EXPOのパビリオン" fetchpriority="high">
-      <div class="hero-content">
-        <p class="eyebrow"><span></span>2100年の万博 × VR</p>
-        <h1 id="page-title">{{ site.data.content.headline | escape | newline_to_br }}</h1>
-        <p class="hero-caption">{{ site.data.content.tagline | escape }}</p>
-        <a class="button button-light" href="#trailer"><span class="play" aria-hidden="true">▶</span> 体験映像を見る <span class="runtime">37秒</span></a>
-      </div>
-      <span class="image-source">開発中の会場画面</span>
-    </section>
-    <section id="worlds" class="section worlds" aria-labelledby="worlds-title">
-      <div class="section-heading">
-        <h2 id="worlds-title">4つの世界へ。</h2>
-        <p>森から宇宙まで。<br>どの世界から遊びに行こう？</p>
-      </div>
-      <div class="world-grid">
-        <article class="world hope">
-          <img src="media/hope.jpg?v=area-overview" width="1280" height="720" alt="花びら型のHOPEの建物と手前の広場を斜め上から見た全景" loading="lazy">
-          <div><h3>HOPE</h3><p>{{ site.data.content.hope | escape }}</p></div>
-        </article>
-        <article class="world green">
-          <img src="media/green.jpg?v=area-overview" width="1600" height="900" alt="Green Worldの森に囲まれた自然博物館と散策路の全景" loading="lazy">
-          <div><h3>Green World</h3><p>{{ site.data.content.green | escape }}</p></div>
-        </article>
-        <article class="world dramatic">
-          <img src="media/dramatic.jpg?v=area-overview" width="640" height="360" alt="Dramaticの金色の屋根を持つ劇場と屋台の並ぶ湖畔の全景" loading="lazy">
-          <div><h3>Dramatic</h3><p>{{ site.data.content.dramatic | escape }}</p></div>
-        </article>
-        <article class="world future">
-          <img src="media/future.jpg?v=area-overview" width="1280" height="720" alt="FUTUREの青い建物、球体シアター、高架軌道を見渡す全景" loading="lazy">
-          <div><h3>FUTURE</h3><p>{{ site.data.content.future | escape }}</p></div>
-        </article>
-      </div>
-    </section>
-    <section id="create" class="create" aria-labelledby="create-title">
-      <div class="create-copy">
-        <h2 id="create-title">遊んだ君が、<br>次の体験をつくる。</h2>
-        <p>{{ site.data.content.create | escape }}</p>
-      </div>
-      <figure><img src="media/poster.jpg?v=2100-2" width="1477" height="2087" alt="遊んだ君が、次の体験をつくる。夕暮れの会場全景と、VRで遊ぶ子、光の道を歩く子を組み合わせたDREAM EXPOのポスター" loading="lazy"><figcaption>広報ポスター</figcaption></figure>
-    </section>
-    <section id="trailer" class="section trailer" aria-labelledby="trailer-title">
-      <div class="section-heading"><h2 id="trailer-title">映像で、万博へ。</h2></div>
-      <video controls playsinline preload="none" poster="media/park.jpg" width="1280" height="720" aria-label="DREAM EXPOの体験紹介映像">
-        <source src="media/trailer.mp4" type="video/mp4">
-        <a href="media/trailer.mp4">体験映像を開く</a>
-      </video>
-      <p>Questのプレイ映像と開発中の会場映像をもとにした紹介動画です。</p>
-    </section>
-    <section id="model" class="section event-model" aria-labelledby="model-title">
-      <p class="section-label">事業の仕組み</p>
-      <h2 id="model-title">{{ site.data.content.model.title | escape }}</h2>
-      <p class="event-intro">{{ site.data.content.model.intro | escape }}</p>
-      <figure class="event-cycle">
-        <picture>
-          <source media="(max-width: 560px)" srcset="media/return-visits-mobile.svg" width="520" height="689">
-          <img src="media/return-visits.svg" width="1236" height="440" loading="lazy" alt="子どもが遊びをつくる。開催のたびに新しい体験が増え、また来たくなる。次の開催へつながる循環。">
-        </picture>
-      </figure>
-      <div id="event-costs" class="event-finance">
-        <div class="event-finance-copy">
-          <h3>体験会を支えるお金</h3>
-          <dl>
-            {% for fee in site.data.content.model.fees %}
-            <div><dt>{{ fee.title | escape }}</dt><dd>{{ fee.body | escape }}</dd></div>
-            {% endfor %}
-          </dl>
-          <p>{{ site.data.content.model.schedule | escape }}</p>
-        </div>
-        <figure class="event-finance-figure">
-          <img src="media/business-flow.svg" width="1424" height="806" loading="lazy" alt="主催者・自治体と保護者がDREAM EXPOを支える。子どもが遊び、つくった作品がDREAM EXPOに戻る。">
-          <figcaption><a href="media/business-flow.svg">費用と体験の流れを拡大</a></figcaption>
-        </figure>
-      </div>
-    </section>
-    <section id="partners" class="section event-partners" aria-labelledby="partners-title">
-      <div class="partner-lead">
-        <p class="section-label">企業・自治体・地域団体の方へ</p>
-        <h2 id="partners-title">{{ site.data.content.partners.title | escape | newline_to_br }}</h2>
-        <p class="event-intro">{{ site.data.content.partners.intro | escape }}</p>
-        <a class="button partner-contact" href="{{ site.data.content.partners.contact_url | escape }}">開催・協力を相談する</a>
-        <p class="partner-contact-note">{{ site.data.content.partners.contact_note | escape }}</p>
-      </div>
-      <ul class="partner-opportunities" role="list" aria-label="募集している協力">
-        {% for role in site.data.content.partners.opportunities %}
-        <li><h3>{{ role.title | escape }}</h3><p>{{ role.body | escape }}</p></li>
-        {% endfor %}
-      </ul>
-    </section>
+  <main>
+    <h1>DREAM EXPOのサイトは移転しました</h1>
+    <p><a href="https://kuto888885.github.io/dreamexpo/">DREAM EXPOの新しいサイトを開く</a></p>
   </main>
-  <footer class="site-footer">
-    <img class="logo" src="media/dream-expo-logo.png" alt="DREAM EXPO" width="148" height="58" loading="lazy">
-    <p>子供が主役の、一生完成しないテーマパーク。</p>
-    <a href="#main">ページ上部へ ↑</a>
-  </footer>
 </body>
 </html>
