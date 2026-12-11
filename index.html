@@ -19,6 +19,7 @@
       <a href="#worlds">4つのエリア</a>
       <a href="#create">つくって遊ぶ</a>
       <a class="nav-trailer" href="#trailer">映像を見る <span aria-hidden="true">↘</span></a>
+      <a class="nav-partners" href="#model">事業・協力募集</a>
     </nav>
   </header>
   <main id="main">
@@ -70,6 +71,46 @@
         <a href="media/trailer.mp4">体験映像を開く</a>
       </video>
       <p>Questのプレイ映像と開発中の会場映像をもとにした紹介動画です。</p>
+    </section>
+    <section id="model" class="section event-model" aria-labelledby="model-title">
+      <p class="section-label">事業の仕組み</p>
+      <h2 id="model-title">{{ site.data.content.model.title | escape }}</h2>
+      <p class="event-intro">{{ site.data.content.model.intro | escape }}</p>
+      <figure class="event-cycle">
+        <picture>
+          <source media="(max-width: 560px)" srcset="media/return-visits-mobile.svg" width="520" height="689">
+          <img src="media/return-visits.svg" width="1236" height="440" loading="lazy" alt="子どもが遊びをつくる。開催のたびに新しい体験が増え、また来たくなる。次の開催へつながる循環。">
+        </picture>
+      </figure>
+      <div id="event-costs" class="event-finance">
+        <div class="event-finance-copy">
+          <h3>体験会を支えるお金</h3>
+          <dl>
+            {% for fee in site.data.content.model.fees %}
+            <div><dt>{{ fee.title | escape }}</dt><dd>{{ fee.body | escape }}</dd></div>
+            {% endfor %}
+          </dl>
+          <p>{{ site.data.content.model.schedule | escape }}</p>
+        </div>
+        <figure class="event-finance-figure">
+          <img src="media/business-flow.svg" width="1424" height="806" loading="lazy" alt="主催者・自治体と保護者がDREAM EXPOを支える。子どもが遊び、つくった作品がDREAM EXPOに戻る。">
+          <figcaption><a href="media/business-flow.svg">費用と体験の流れを拡大</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="partners" class="section event-partners" aria-labelledby="partners-title">
+      <div class="partner-lead">
+        <p class="section-label">企業・自治体・地域団体の方へ</p>
+        <h2 id="partners-title">{{ site.data.content.partners.title | escape | newline_to_br }}</h2>
+        <p class="event-intro">{{ site.data.content.partners.intro | escape }}</p>
+        <a class="button partner-contact" href="{{ site.data.content.partners.contact_url | escape }}">開催・協力を相談する</a>
+        <p class="partner-contact-note">{{ site.data.content.partners.contact_note | escape }}</p>
+      </div>
+      <ul class="partner-opportunities" role="list" aria-label="募集している協力">
+        {% for role in site.data.content.partners.opportunities %}
+        <li><h3>{{ role.title | escape }}</h3><p>{{ role.body | escape }}</p></li>
+        {% endfor %}
+      </ul>
     </section>
   </main>
   <footer class="site-footer">

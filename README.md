@@ -2,7 +2,7 @@
 
 ## 文章の更新
 
-GitHubの [_data/content.yml](_data/content.yml) を開き、右上の鉛筆アイコンを押します。冒頭の見出しと、4エリア・制作広場の紹介文がまとまっています。文章を変えて `Commit changes` を押すと、GitHub Pagesが公開ページを更新します。
+GitHubの [_data/content.yml](_data/content.yml) を開き、右上の鉛筆アイコンを押します。冒頭の見出し、4エリア・制作広場の紹介文、事業の仕組み、協力募集の内容と問い合わせ先を編集できます。文章を変えて `Commit changes` を押すと、GitHub Pagesが公開ページを更新します。
 
 - `index.html` はページの並びと画像・動画の指定です。
 - `style.css` は色、文字、スマートフォン表示を調整するファイルです。
